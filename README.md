@@ -17,12 +17,12 @@ Anywhere in the US, on-site, hybrid or remote.
 
 - Design: a planner reads an attack graph, agents run in batches, and a plain-Python evaluator decides what access was really gained.
 - Status: work in progress. The test suite is not green, and a target is checked when an agent is spawned, not on each tool call.
-- Proof: [planner](https://github.com/Cosmic-Arch69/wraith-py/blob/main/wraith_py/pipeline/planner.py), [evaluator](https://github.com/Cosmic-Arch69/wraith-py/blob/main/wraith_py/pipeline/evaluator.py), [scope guard](https://github.com/Cosmic-Arch69/wraith-py/blob/main/wraith_py/services/scope_guard.py), [known weaknesses](https://github.com/Cosmic-Arch69/wraith-py#security), [test results](https://github.com/Cosmic-Arch69/wraith-py#tests)
+- Proof: [pipeline](https://github.com/Cosmic-Arch69/wraith-py/tree/main/wraith_py/pipeline), [scope guard](https://github.com/Cosmic-Arch69/wraith-py/blob/main/wraith_py/services/scope_guard.py), [known weaknesses](https://github.com/Cosmic-Arch69/wraith-py#security), [test results](https://github.com/Cosmic-Arch69/wraith-py#tests)
 - Before it: [wraith](https://github.com/Cosmic-Arch69/wraith), the TypeScript reference implementation. It ran against [my own lab](https://github.com/Cosmic-Arch69/wraith#the-lab), where 21 custom Wazuh rules watched it. That lab is gone and the rules are not in the repo.
 
 ### Background
 
-- Security engineer at Heliophage Security LLC, a company of one, since September 2026. Both tools sit under it.
+- Security engineer at Heliophage Security LLC, a company of one, since September 2026.
 - Junior security engineer at SVS Enterprises, three years and four months.
 - MS in Cybersecurity and Networks, University of New Haven. CompTIA Security+.
 
